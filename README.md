@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Min%20SDK-30%20(Android%2011)-blue" alt="Min SDK"/>
   <img src="https://img.shields.io/badge/Target%20SDK-34%20(Android%2014)-green" alt="Target SDK"/>
   <img src="https://img.shields.io/badge/Architecture-AndroidX%20Leanback-orange" alt="Architecture"/>
-  <img src="https://img.shields.io/badge/Version-2.0.0--red" alt="Version"/>
+  <img src="https://img.shields.io/badge/Version-2.0.0-red" alt="Version"/>
   <img src="https://img.shields.io/badge/License-Non--Commercial-lightgrey" alt="License"/>
 </p>
 
